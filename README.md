@@ -1,1 +1,1 @@
-ACD EXP 1-8 is covered here. HowTo.md is detailed so you can perform the experiment even though you know nothing.
+ACD Experiments 1–8 with instructions and required files for performing each experiment.
