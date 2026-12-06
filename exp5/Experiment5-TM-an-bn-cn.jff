@@ -1,0 +1,176 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<structure>
+  <type>turing</type>
+  <automaton>
+    <state id="0" name="q0">
+      <x>100.0</x>
+      <y>300.0</y>
+      <initial />
+    </state>
+    <state id="1" name="q1">
+      <x>320.0</x>
+      <y>120.0</y>
+    </state>
+    <state id="2" name="q2">
+      <x>550.0</x>
+      <y>120.0</y>
+    </state>
+    <state id="3" name="q3">
+      <x>770.0</x>
+      <y>300.0</y>
+    </state>
+    <state id="4" name="q4">
+      <x>320.0</x>
+      <y>520.0</y>
+    </state>
+    <state id="5" name="q5">
+      <x>550.0</x>
+      <y>520.0</y>
+    </state>
+    <state id="6" name="q6">
+      <x>770.0</x>
+      <y>520.0</y>
+      <final />
+    </state>
+    <transition>
+      <from>0</from>
+      <to>0</to>
+      <read>X</read>
+      <write>X</write>
+      <move>R</move>
+    </transition>
+    <transition>
+      <from>0</from>
+      <to>1</to>
+      <read>a</read>
+      <write>X</write>
+      <move>R</move>
+    </transition>
+    <transition>
+      <from>0</from>
+      <to>4</to>
+      <read>Y</read>
+      <write>Y</write>
+      <move>R</move>
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>1</to>
+      <read>a</read>
+      <write>a</write>
+      <move>R</move>
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>1</to>
+      <read>Y</read>
+      <write>Y</write>
+      <move>R</move>
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>2</to>
+      <read>b</read>
+      <write>Y</write>
+      <move>R</move>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read>b</read>
+      <write>b</write>
+      <move>R</move>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>2</to>
+      <read>Z</read>
+      <write>Z</write>
+      <move>R</move>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>3</to>
+      <read>c</read>
+      <write>Z</write>
+      <move>L</move>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read>a</read>
+      <write>a</write>
+      <move>L</move>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read>b</read>
+      <write>b</write>
+      <move>L</move>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read>c</read>
+      <write>c</write>
+      <move>L</move>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read>X</read>
+      <write>X</write>
+      <move>L</move>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read>Y</read>
+      <write>Y</write>
+      <move>L</move>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>3</to>
+      <read>Z</read>
+      <write>Z</write>
+      <move>L</move>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>0</to>
+      <read />
+      <write />
+      <move>R</move>
+    </transition>
+    <transition>
+      <from>4</from>
+      <to>4</to>
+      <read>Y</read>
+      <write>Y</write>
+      <move>R</move>
+    </transition>
+    <transition>
+      <from>4</from>
+      <to>5</to>
+      <read>Z</read>
+      <write>Z</write>
+      <move>R</move>
+    </transition>
+    <transition>
+      <from>5</from>
+      <to>5</to>
+      <read>Z</read>
+      <write>Z</write>
+      <move>R</move>
+    </transition>
+    <transition>
+      <from>5</from>
+      <to>6</to>
+      <read />
+      <write />
+      <move>S</move>
+    </transition>
+  </automaton>
+</structure>
