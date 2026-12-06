@@ -1,6 +1,6 @@
 # How to Set Up and Run JFLAP 7.1 on Windows
 
-**Subject:** Automata and Compiler Design (ACD)  
+**Subject:** Automata Compiler Design (ACD)  
 **Operating system:** Windows 10 / 11
 
 ## 1. Check whether Java is installed
